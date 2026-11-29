@@ -4,7 +4,6 @@ dependencies:
   config:
     - core.entity_view_mode.node.card
     - node.type.recipe
-    - system.menu.main
   module:
     - node
     - user
@@ -279,7 +278,7 @@ display:
       display_extenders: {  }
       path: our-recipes
       menu:
-        type: normal
+        type: none
         title: Recipes
         description: ''
         weight: 30

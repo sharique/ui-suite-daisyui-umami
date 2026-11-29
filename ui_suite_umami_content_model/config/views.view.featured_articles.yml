@@ -4,7 +4,6 @@ dependencies:
   config:
     - core.entity_view_mode.node.card
     - node.type.article
-    - system.menu.main
   module:
     - node
     - user
@@ -279,7 +278,7 @@ display:
       display_extenders: {  }
       path: articles
       menu:
-        type: normal
+        type: none
         title: Articles
         description: ''
         weight: 20

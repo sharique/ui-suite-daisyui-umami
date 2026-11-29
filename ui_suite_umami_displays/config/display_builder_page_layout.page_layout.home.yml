@@ -11,33 +11,51 @@ conditions:
     pages: <front>
 profile: default
 sources:
-- node_id: topbar0000000001
+- node_id: 214dc46284695a36
   source_id: component
   source:
     component:
-      component_id: ui_suite_daisyui:navbar
+      component_id: 'ui_suite_daisyui:navbar'
       slots:
         start:
           sources:
-          - node_id: langswitch0000001
-            source_id: block
+          - node_id: 8f65146fcfafce9a
+            source_id: component
             source:
-              plugin_id: language_block:language_interface
-            third_party_settings: {}
-        center:
-          sources: []
+              component:
+                component_id: 'ui_suite_daisyui:menu'
+                variant_id:
+                  source_id: select
+                  source:
+                    value: horizontal__md
+                  node_id: 6b0bf5fd48633
+                props:
+                  attributes:
+                    source_id: attributes
+                    source:
+                      value: ''
+                    node_id: 6b0bf5fd4875b
+                  items:
+                    source_id: language_switcher
+                    source:
+                      language_type: language_interface
+                    node_id: 6b0bf5fd48806
+                  collapsible:
+                    source_id: select
+                    source:
+                      value: ''
+                    node_id: 6b0bf5fd488a2
+                slots: {  }
         end:
           sources:
           - node_id: 80fe7efc155c1074
             source_id: block
             source:
-              plugin_id: system_menu_block:account
+              plugin_id: 'system_menu_block:account'
   third_party_settings:
     styles:
-      selected:
-        colors_background_color: bg-base-100
-        typography_font_size: text-sm
-      extra: container mx-auto
+      selected: {  }
+      extra: 'container mx-auto'
 - node_id: 7995f9956404635d
   source_id: component
   source:

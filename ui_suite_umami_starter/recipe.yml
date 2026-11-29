@@ -101,6 +101,12 @@ config:
                 ":root": "#fbf5ee"
               color-base-300:
                 ":root": "#e6eee0"
+              color-recipe-collections-bg:
+                ":root": "#767775"
+              color-warning:
+                ":root": "#e09600"
+              color-warning-content:
+                ":root": "#000000"
               color-base-content:
                 ":root": "#464646"
               color-info:
@@ -115,6 +121,52 @@ config:
                 ":root": "#cc2a00"
               color-error-content:
                 ":root": "#ffffff"
+              color-muted:
+                ":root": "#5f635d"
+              color-button-primary:
+                ":root": "#d93760"
+              color-border-soft:
+                ":root": "#eec2cb"
+              color-message-status-border:
+                ":root": "#cbdebc"
+              color-message-warning-bg:
+                ":root": "#fcf1d4"
+              color-message-warning-border:
+                ":root": "#fae2a4"
+              color-message-error-bg:
+                ":root": "#f9e6eb"
+              color-message-error-border:
+                ":root": "#f8c8d5"
+              color-blockquote-bg:
+                ":root": "#f4f2e9"
+              color-help-bg:
+                ":root": "#eef5f9"
+              color-node-unpublished-bg:
+                ":root": "#fff4f4"
+              color-border-light:
+                ":root": "#cccccc"
+              color-border-divider:
+                ":root": "#e8e8e8"
+              color-dialog-bg:
+                ":root": "#f3f4ee"
+              color-progress-track:
+                ":root": "#f2f1eb"
+              color-progress-bar:
+                ":root": "#007ecc"
+              color-strength-track:
+                ":root": "#ebeae4"
+              color-strength-weak:
+                ":root": "#e62600"
+              color-strength-good:
+                ":root": "#0074bd"
+              color-strength-strong:
+                ":root": "#77b259"
+              color-password-suggestions-border:
+                ":root": "#b4b4b4"
+              color-password-match-ok:
+                ":root": "#325e1c"
+              color-password-match-error:
+                ":root": "#a51b00"
               radius-selector:
                 ":root": "10em"
               radius-field:

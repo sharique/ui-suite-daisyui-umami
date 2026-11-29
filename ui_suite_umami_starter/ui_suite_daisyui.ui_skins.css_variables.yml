@@ -80,6 +80,13 @@ color-base-300:
   default_values:
     ":root": "#e6eee0"
 
+color-recipe-collections-bg:
+  category: "Colors"
+  label: "Recipe collections block background (also disabled buttons and form item borders)"
+  type: textfield
+  default_values:
+    ":root": "#767775"
+
 color-base-content:
   category: "Colors"
   label: "Foreground content color to use on base color"
@@ -120,14 +127,14 @@ color-warning:
   label: "Warning color"
   type: textfield
   default_values:
-    ":root": ""
+    ":root": "#e09600"
 
 color-warning-content:
   category: "Colors"
   label: "Foreground content color to use on warning color"
   type: textfield
   default_values:
-    ":root": ""
+    ":root": "#000000"
 
 color-error:
   category: "Colors"
@@ -142,6 +149,167 @@ color-error-content:
   type: textfield
   default_values:
     ":root": "#ffffff"
+
+color-muted:
+  category: "Colors: Umami extras"
+  label: "Muted text color, also the footer background"
+  type: textfield
+  default_values:
+    ":root": "#5f635d"
+
+color-button-primary:
+  category: "Colors: Umami extras"
+  label: "Primary button color (raspberry)"
+  type: textfield
+  default_values:
+    ":root": "#d93760"
+
+color-border-soft:
+  category: "Colors: Umami extras"
+  label: "Soft decorative border (recipe ingredient and instruction lists)"
+  type: textfield
+  default_values:
+    ":root": "#eec2cb"
+
+color-message-status-border:
+  category: "Colors: Messages"
+  label: "Status message border"
+  type: textfield
+  default_values:
+    ":root": "#cbdebc"
+
+color-message-warning-bg:
+  category: "Colors: Messages"
+  label: "Warning message background"
+  type: textfield
+  default_values:
+    ":root": "#fcf1d4"
+
+color-message-warning-border:
+  category: "Colors: Messages"
+  label: "Warning message border"
+  type: textfield
+  default_values:
+    ":root": "#fae2a4"
+
+color-message-error-bg:
+  category: "Colors: Messages"
+  label: "Error message background"
+  type: textfield
+  default_values:
+    ":root": "#f9e6eb"
+
+color-message-error-border:
+  category: "Colors: Messages"
+  label: "Error message border"
+  type: textfield
+  default_values:
+    ":root": "#f8c8d5"
+
+color-blockquote-bg:
+  category: "Colors: Umami extras"
+  label: "Blockquote background"
+  type: textfield
+  default_values:
+    ":root": "#f4f2e9"
+
+color-help-bg:
+  category: "Colors: Umami extras"
+  label: "Help block background"
+  type: textfield
+  default_values:
+    ":root": "#eef5f9"
+
+color-node-unpublished-bg:
+  category: "Colors: Umami extras"
+  label: "Unpublished content background"
+  type: textfield
+  default_values:
+    ":root": "#fff4f4"
+
+color-border-light:
+  category: "Colors: Admin (Classy)"
+  label: "Light border (details, dialogs)"
+  type: textfield
+  default_values:
+    ":root": "#cccccc"
+
+color-border-divider:
+  category: "Colors: Admin (Classy)"
+  label: "Dropbutton divider border"
+  type: textfield
+  default_values:
+    ":root": "#e8e8e8"
+
+color-dialog-bg:
+  category: "Colors: Admin (Classy)"
+  label: "Dialog background"
+  type: textfield
+  default_values:
+    ":root": "#f3f4ee"
+
+color-progress-track:
+  category: "Colors: Admin (Classy)"
+  label: "Progress bar track"
+  type: textfield
+  default_values:
+    ":root": "#f2f1eb"
+
+color-progress-bar:
+  category: "Colors: Admin (Classy)"
+  label: "Progress bar"
+  type: textfield
+  default_values:
+    ":root": "#007ecc"
+
+color-strength-track:
+  category: "Colors: Password strength"
+  label: "Password strength meter background"
+  type: textfield
+  default_values:
+    ":root": "#ebeae4"
+
+color-strength-weak:
+  category: "Colors: Password strength"
+  label: "Password strength: weak"
+  type: textfield
+  default_values:
+    ":root": "#e62600"
+
+color-strength-good:
+  category: "Colors: Password strength"
+  label: "Password strength: good"
+  type: textfield
+  default_values:
+    ":root": "#0074bd"
+
+color-strength-strong:
+  category: "Colors: Password strength"
+  label: "Password strength: strong (also fair uses the warning color)"
+  type: textfield
+  default_values:
+    ":root": "#77b259"
+
+color-password-suggestions-border:
+  category: "Colors: Password strength"
+  label: "Password suggestions border"
+  type: textfield
+  default_values:
+    ":root": "#b4b4b4"
+
+color-password-match-ok:
+  category: "Colors: Password strength"
+  label: "Password match text"
+  type: textfield
+  default_values:
+    ":root": "#325e1c"
+
+color-password-match-error:
+  category: "Colors: Password strength"
+  label: "Password mismatch text"
+  type: textfield
+  default_values:
+    ":root": "#a51b00"
 
 radius-selector:
   category: "Border radius"

@@ -7,33 +7,55 @@ weight: 0
 conditions: {}
 profile: default
 sources:
-- node_id: topbar0000000001
+- node_id: b39ebdc19159fc76
   source_id: component
   source:
     component:
-      component_id: ui_suite_daisyui:navbar
+      component_id: 'ui_suite_daisyui:navbar'
       slots:
         start:
           sources:
-          - node_id: langswitch0000001
-            source_id: block
+          - node_id: e5f2deee29e23b1c
+            source_id: component
             source:
-              plugin_id: language_block:language_interface
-            third_party_settings: {}
-        center:
-          sources: []
+              component:
+                component_id: 'ui_suite_daisyui:menu'
+                variant_id:
+                  source_id: select
+                  source:
+                    value: horizontal__md
+                  node_id: 6b0af018686c9
+                props:
+                  attributes:
+                    source_id: attributes
+                    source:
+                      value: ''
+                    node_id: 6b0af01868784
+                  items:
+                    source_id: language_switcher
+                    source:
+                      language_type: language_interface
+                    node_id: 6b0af018687ee
+                  collapsible:
+                    source_id: select
+                    source:
+                      value: closed
+                    node_id: 6b0af018688a5
+                slots: {  }
+            third_party_settings:
+              styles:
+                selected: {  }
+                extra: ''
         end:
           sources:
           - node_id: 80fe7efc155c1074
             source_id: block
             source:
-              plugin_id: system_menu_block:account
+              plugin_id: 'system_menu_block:account'
   third_party_settings:
     styles:
-      selected:
-        colors_background_color: bg-base-100
-        typography_font_size: text-sm
-      extra: container mx-auto
+      selected: {  }
+      extra: 'container mx-auto'
 - node_id: 7995f9956404635d
   source_id: component
   source:
