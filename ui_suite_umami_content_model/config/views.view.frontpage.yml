@@ -270,35 +270,13 @@ display:
         groups:
           1: AND
       style:
-        type: ui_patterns
+        type: grid_responsive
         options:
-          ui_patterns:
-            ui_patterns:
-              component_id: 'ui_suite_daisyui:grid_cols'
-              variant_id: null
-              props:
-                grid_cols:
-                  source_id: select
-                  source:
-                    value: '1'
-                grid_cols_md:
-                  source_id: select
-                  source:
-                    value: '2'
-                grid_cols_lg:
-                  source_id: select
-                  source:
-                    value: '2'
-                gap:
-                  source_id: select
-                  source:
-                    value: '4'
-              slots:
-                items:
-                  sources:
-                    -
-                      source_id: view_rows
-                      source: {  }
+          uses_fields: false
+          columns: 2
+          cell_min_width: 240
+          grid_gutter: 14
+          alignment: horizontal
       row:
         type: 'entity:node'
         options:
@@ -324,7 +302,7 @@ display:
           plugin_id: text
           empty: false
           content:
-            value: '<h2 style="text-align:center;font-size:1.5rem;padding:1.5rem 0">Explore recipes across every type of occasion, ingredient, and skill level</h2>'
+            value: '<p class="text-align-center">Explore recipes across every type of occasion, ingredient, and skill level.</p>'
             format: full_html
           tokenize: false
       footer: {  }
@@ -394,7 +372,7 @@ display:
           plugin_id: text
           empty: false
           content:
-            value: '<p class="text-align-center">Explore recipes across every type of occasion, ingredient, and skill level</p>'
+            value: '<p class="text-align-center text-2xl ">Explore recipes across every type of occasion, ingredient, and skill level</p>'
             format: full_html
           tokenize: false
       rendering_language: '***LANGUAGE_language_content***'

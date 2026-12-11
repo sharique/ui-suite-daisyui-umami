@@ -16,8 +16,8 @@ install:
 recipes:
   - ui_suite_umami_content_model
   - ui_suite_umami_multilingual
-  - ui_suite_umami_displays
   - ui_suite_umami_content
+  - ui_suite_umami_displays
 config:
   # Module and theme default config entities are not installed by a recipe, so
   # the admin experience (gin blocks, content/people/media listings and bulk
@@ -92,9 +92,9 @@ config:
               color-accent-content:
                 ":root": "#ffffff"
               color-neutral:
-                ":root": "#767775"
+                ":root": "#464646"
               color-neutral-content:
-                ":root": "#ffffff"
+                ":root": "#fbf5ee"
               color-base-100:
                 ":root": "#ffffff"
               color-base-200:

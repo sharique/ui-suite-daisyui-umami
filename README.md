@@ -1,8 +1,10 @@
 # UI Suite Umami recipes
 
-An Umami-style food magazine (the `demo_umami` profile) rebuilt as Drupal recipes. It is rendered only with
-the `ui_suite_daisyui` theme, Display Builder and UI Patterns: no Umami theme, and Layout Builder is not used
-(the module is enabled only because core `navigation` depends on it).
+**Goal:** attempt to rebuild the Umami demo site using UI Suite DaisyUI, without custom theming.
+
+It is the `demo_umami` profile rebuilt as Drupal recipes. It is rendered only with the `ui_suite_daisyui`
+theme, Display Builder and UI Patterns: no Umami theme, and Layout Builder is not used (the module is
+enabled only because core `navigation` depends on it).
 
 ## Apply
 
@@ -67,7 +69,7 @@ daisyUI colors (set from Umami's palette):
 | `color-primary` / `-content` | `#008068` / `#ffffff` | Brand green |
 | `color-secondary` / `-content` | `#fcece7` / `#464646` | Pale pink |
 | `color-accent` / `-content` | `#da3c13` / `#ffffff` | Orange red |
-| `color-neutral` / `-content` | `#767775` / `#ffffff` | Grey |
+| `color-neutral` / `-content` | `#464646` / `#fbf5ee` | Dark grey, cream |
 | `color-base-100` / `-200` / `-300` | `#ffffff` / `#fbf5ee` / `#e6eee0` | Page, cream, light green |
 | `color-base-content` | `#464646` | Body text |
 | `color-info`, `color-success`, `color-error` | `#0094f0`, `#008068`, `#cc2a00` | Messages and links |
@@ -112,8 +114,3 @@ To add or change a color: edit the value in `recipe.yml` and in the reference fi
 or set it on an existing site with
 `drush config:set ui_suite_daisyui.settings third_party_settings.ui_skins.css_variables.<name> '{":root": "#xxxxxx"}' --input-format=yaml`
 and run `drush cr`.
-
-## Regenerating config
-
-`docs/superpowers/tools/build-content-model.php` copies Umami's config into the recipes; `sync-strict.py` then
-refreshes the `strict:` lists. The other `build-*.py` scripts are one-off patches of the Display Builder config.

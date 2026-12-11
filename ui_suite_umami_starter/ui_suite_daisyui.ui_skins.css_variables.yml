@@ -50,14 +50,14 @@ color-neutral:
   label: "Neutral dark color"
   type: textfield
   default_values:
-    ":root": "#767775"
+    ":root": "#464646"
 
 color-neutral-content:
   category: "Colors"
   label: "Foreground content color to use on neutral color"
   type: textfield
   default_values:
-    ":root": "#ffffff"
+    ":root": "#fbf5ee"
 
 color-base-100:
   category: "Colors"
