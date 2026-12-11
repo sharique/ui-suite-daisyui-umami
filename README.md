@@ -30,6 +30,10 @@ recipe has been applied).
 
 - Drupal core 11.4+, and these projects (development branches at the time of writing): `ui_suite_daisyui`
   5.0.x, `display_builder` 1.0.x, `ui_patterns` 2.0.x, `ui_icons`, `ui_skins`, `ui_styles`, `gin` 5.
+- The language switcher in the header needs the `language_switcher` UI Patterns source, which
+  [ui_patterns MR !612](https://git.drupalcode.org/project/ui_patterns/-/merge_requests/612) adds. Until that is
+  merged into the `ui_patterns` release you use, apply the MR to `ui_patterns`. Without it the header navbar's menu
+  has no language links.
 - The Heroicons library at `/libraries/heroicons` (the theme's `hero_solid_16` icon pack): the `npm-asset/heroicons`
   package via asset-packagist, or copy `heroicons@2.2.0` there. Without it the icons on the cards render empty.
 - The `local/*` package names in the `composer.json` files only resolve through Composer `path` repositories.
